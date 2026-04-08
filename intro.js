@@ -1,3 +1,3 @@
-console.log("Name: GitHub Copilot");
-console.log("Age: 1");
-console.log("Favorite programming language: JavaScript");
+console.log("Name: Prince");
+console.log("Age: 20");
+console.log("Favorite programming language: Python");
